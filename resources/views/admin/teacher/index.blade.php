@@ -90,6 +90,9 @@
                                      </tr>
                                  </thead>
                                  <tbody>
+
+
+                                     {{-- asasdsdasdasdasdgit --}}
                                      @foreach ($teachers as $teach)
                                          <tr>
                                              <td>{{ $teach->name }}</td>
@@ -102,7 +105,7 @@
                                              <td>{{ $teach->cities->city_name ?? '' }}</td>
                                              <td>{{ $teach->pin }}</td>
                                              <td>{{ $teach->url }}</td>
-                                             <td> 
+                                             <td>
                                                 <img src="{{ url('teachers_images/' . $teach->image) }}" alt="teacher">
                                              </td>
                                              <td>{{ $teach->hobbies }}</td>
