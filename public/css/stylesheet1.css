@@ -1,0 +1,43 @@
+
+#main{
+    width:70%;
+    border-right: 5px solid rgb(200, 201, 202);
+    border-bottom: 9px solid rgb(200, 201, 202);
+    border-top: 5px solid rgb(200, 201, 202);
+    border-left: 2px solid rgb(200, 201, 202);
+    padding: 10px;
+    margin-top: 30px;
+} 
+ .content{
+    font-weight: bold;
+ }
+ 
+ .content::before{
+            content: "";
+            display: inline-block;
+            width: 4px;
+            height: 12px;
+            background-image: url(../image/line.png);
+            background-size: contain;
+            background-repeat: no-repeat;
+        }
+ 
+.maintable .frm
+{
+    display: flex;
+    
+    align-items: end;
+}
+.maintable  tr, td, th {
+    border: 1px solid black;
+}
+    .like-icon {
+      font-size: 24px;
+      cursor: pointer;
+      color: gray;
+    }
+    .liked {
+      color: red;
+    }
+
+    
